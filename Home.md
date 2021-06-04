@@ -35,3 +35,5 @@ Cs137 в чернике.
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210227-133249.png]]
 
+Внешний вид прибора.
+[[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210207_145107.jpg]]
