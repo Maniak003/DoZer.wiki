@@ -21,7 +21,7 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 Хрустальная ваза.
 
-[[Image:Изображение1.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20201224-195708.png]]
 
 Ториевый источник.
 
