@@ -29,7 +29,7 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 Cs137 в чернике.
 
-[[Image:Изображение3.png|top]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210519-121428.png]]
 
 Датчик дыма.
 
