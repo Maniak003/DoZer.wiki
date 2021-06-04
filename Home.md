@@ -33,5 +33,5 @@ Cs137 в чернике.
 
 Датчик дыма.
 
-[[Image:Изображение4.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210227-133249.png]]
 
