@@ -10,7 +10,7 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20201008_110059.jpg]]
 
-Сцинтилляционный кристалл: NaI(Tl), CsI(Tl), Cs(Na)
+Сцинтилляционный кристалл: NaI(Tl), CsI(Tl), CsI(Na)
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20200828_080617.jpg]]
 
