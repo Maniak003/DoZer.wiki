@@ -1,6 +1,7 @@
-'''
+* https://github.com/Maniak003/DoZer/wiki/Assemble_manual
+
 == Описание ==
-'''
+
 
 DoZer – Сцинтилляционный спектрометр — дозиметер.
 
