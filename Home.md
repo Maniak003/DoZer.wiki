@@ -6,3 +6,4 @@
 
 [Инструкция по сборке](https://github.com/Maniak003/DoZer/wiki/Assemble_manual)
 
+[По для android](https://github.com/Maniak003/DoZer/wiki/Android-app)
