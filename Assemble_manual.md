@@ -8,6 +8,10 @@
 
 `AT+ADDVIN0` -- Интервал опроса -- 1 сек.
 
+Плата изготовлена методом ЛУТ на двухстороннем стеклотекстолите с медью 35 um.
+
+[[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210530_200147.jpg]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210530_200202.jpg]]
 
 Побключение bluetooth модуля JDY-19.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/DoZer_JDY-19.png]]
