@@ -14,7 +14,9 @@
 
 Кнопка -- Log (не доделано).
 
-Активирует окно событий.
+Активирует окно событий. Примерный вид.
+
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210608-120211.png]]
 
 Кнопка -- Setup
 
