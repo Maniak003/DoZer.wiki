@@ -18,7 +18,7 @@
 
 Подключение SiPM.
 
-[[https://github.com/Maniak003/DoZer/blob/main/Documents/DoZer_SiPM.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/DoZer_SiPM.png]]
 
 ВНИМАНИЕ!!! SiPM категорически запрещается промывать чистым спиртом. Спирт растворяет защитный слой. В случае загрязнения достаточно протереть.
 
