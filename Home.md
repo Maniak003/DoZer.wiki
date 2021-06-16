@@ -1,4 +1,4 @@
-# DoZer – Scintillation gamma-spectrometer dosimeter.
+# DoZer – Scintillation gamma-spectrometer -- dosimeter.
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210417_202949.jpg]]
 
