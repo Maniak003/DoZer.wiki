@@ -2,7 +2,7 @@
 
 [Description](https://github.com/Maniak003/DoZer/wiki/Description)
 
-[Assembly instruction](https://github.com/Maniak003/DoZer/wiki/Assemble_manual)
+[Assembly instruction](https://github.com/Maniak003/DoZer/wiki/Assembly-manual)
 
 [Android application](https://github.com/Maniak003/DoZer/wiki/Android-app)
 
