@@ -31,7 +31,7 @@
 Размещаем SiPM на медной фольге.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210425_131545.jpg]]
 
-Наносим эммерсионную житкость.
+Наносим иммерсионную житкость.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210425_131629.jpg]]
 
 Так должно получиться.
