@@ -12,11 +12,11 @@
 
 Кнопка -- History (не доделано).
 
-Кнопка -- Log (не доделано).
+Кнопка -- Log.
 
-Активирует окно событий. Примерный вид.
+Активирует окно событий. В приборе хранится 255 событий.
 
-[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210608-120211.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210627-153201.png]]
 
 Кнопки -- 1 и X
 
