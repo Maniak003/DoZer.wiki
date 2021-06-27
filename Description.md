@@ -20,6 +20,10 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 Примеры спектров.
 
+Урановое стекло.
+
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210626-123716.png]]
+
 Хрустальная ваза.
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20201224-195708.png]]
