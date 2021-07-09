@@ -2,7 +2,7 @@
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210613-175320.png]]
 
-Кнопка -- to BqMon / SPE
+Кнопка -- to BqMon / to SPE
 
 Сохраняет спектр в выбранных форматах: SPE или BqMon XML.
 
