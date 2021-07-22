@@ -30,7 +30,7 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 Ториевый источник.
 
-[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210418-202221.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210717-224149.png]]
 
 Cs137 в чернике.
 
