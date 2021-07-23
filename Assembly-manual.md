@@ -8,6 +8,10 @@
 
 `AT+ADDVIN0` -- Интервал опроса -- 1 сек.
 
+Принципиальная схема.
+
+[[https://github.com/Maniak003/DoZer/blob/main/picture/SC-STM32L412K8.png]]
+
 Плата изготовлена методом ЛУТ на двухстороннем стеклотекстолите с медью 35 um.
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210530_200147.jpg]]
