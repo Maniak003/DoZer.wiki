@@ -28,7 +28,7 @@
 
 Активирует окно настроек. Интерфейс настроек позволяет изменять параметры для прибора и приложения.
 
-[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210607-130254.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210723-102525.png]]
 
 Кнопка -- Scan.
 
