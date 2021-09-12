@@ -14,6 +14,8 @@
 
 `AT+ADVIN=10000` -- Интервал опроса в состоянии ожидания -- 10 сек.
 
+Сигнал "status" снимается с пина PIO11.
+
 **Принципиальная схема.**
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/SC-STM32L412K8.png]]
