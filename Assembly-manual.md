@@ -25,11 +25,13 @@
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210530_200147.jpg]]
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210530_200202.jpg]]
 
-Побключение bluetooth модуля JDY-19.
+Подключение bluetooth модуля JDY-19.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/DoZer_JDY-19.png]]
 
-Подключение SiPM.
+Подключение bluetooth модуля FSC-BT691.
+[[https://github.com/Maniak003/DoZer/blob/main/Documents/DoZer_FSC-BT691.png]]
 
+Подключение SiPM.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/DoZer_SiPM.png]]
 
 ВНИМАНИЕ!!! SiPM серии microFC категорически запрещается промывать чистым спиртом. Спирт растворяет защитный слой. В случае загрязнения достаточно протереть.
