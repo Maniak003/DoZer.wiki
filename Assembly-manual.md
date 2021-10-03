@@ -52,3 +52,7 @@
 
 Так должно получиться.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20210425_132600.jpg]]
+
+**Аккумулятор который отлично подходит под размер корпуса.**
+[[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20211003_150513.jpg]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20211003_150646.jpg]]
