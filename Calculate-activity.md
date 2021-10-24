@@ -1,0 +1,9 @@
+Вычисление активности изотопа (в разработке).
+
+Необходимо в файл https://github.com/Maniak003/DoZer/blob/main/Documents/isotops.list, добавить колонку с эфективностью. В исходном файле эффективность расчитана для кристалла NaI:Tl 10x40 и эмкости Маринелли с такой геометрией:
+
+[[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20211022_104049.jpg]]
+
+Тогда будем получать в строке справочника изотопов, значение активности:
+
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20211024-135302.png]]
