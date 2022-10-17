@@ -1,6 +1,6 @@
 Версия прибора с кристаллом SrI2:Eu, размером 14x14x25,5.
 
-Так выглядит упаковка кристалла с четырмя microFJ60035 и датчиком температоры.
+Так выглядит упаковка кристалла с четырмя microFJ60035 и датчиком температуры.
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20211007_115442.jpg]]
 [[https://github.com/Maniak003/DoZer/blob/main/picture/IMG_20211007_115449.jpg]]
