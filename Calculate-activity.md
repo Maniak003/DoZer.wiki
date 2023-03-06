@@ -7,6 +7,6 @@
 
 Тогда будем получать в строке справочника изотопов, значение активности:
 
-[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20211024-135302.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20230306-181206.png]]
 
 Значение активности для подстановки в файл [isotops.list](https://github.com/Maniak003/DoZer/blob/main/Documents/isotops.list), можно расчитать используя программу LSRM. После расчета эффективности для заданной геометрии, нужно расчитать количество Bq на cps. Например для cs-137 (квантовый выход 85% для энергии 662кэВ), для выше указанной геометрии получим: 1/(1.4024E-3 * 0.85) = 839Bq/cps.
