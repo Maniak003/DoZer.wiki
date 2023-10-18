@@ -18,6 +18,8 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 Потребление при отключенном bluetooth: 650uA с модулем JDY-19, 570uA с модулем FSC BT-691.
 
+[[https://github.com/Maniak003/DoZer/blob/main/Documents/DoZer-current.png]]
+
 Примеры спектров.
 
 Урановое стекло.
