@@ -22,6 +22,9 @@ DoZer – Сцинтилляционный спектрометр — дозим
 
 Примеры спектров.
 
+Ra-226.
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20231105-155654.png]]
+
 Урановое стекло.
 
 [[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210626-123716.png]]
