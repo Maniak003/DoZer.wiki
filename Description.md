@@ -38,8 +38,7 @@ Ra-226.
 [[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210717-224149.png]]
 
 Cs137 в чернике.
-
-[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20210519-121428.png]]
+[[https://github.com/Maniak003/DoZer/blob/main/picture/Screenshot_20230311-170219.png]]
 
 Датчик дыма.
 
